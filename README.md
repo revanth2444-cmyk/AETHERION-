@@ -1,20 +1,97 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AETHERION
 
-# Run and deploy your AI Studio app
+### AI-Powered Strategic Scenario Simulation
 
-This contains everything you need to run your app locally.
+AETHERION is an AI-powered application designed to explore strategic scenarios, evaluate possible decisions, and examine potential outcomes through intelligent simulation.
 
-View your app in AI Studio: https://ai.studio/apps/9f00b74c-60bf-41f5-869b-93e26deca5d8
+The project explores how artificial intelligence can support structured thinking, scenario analysis, and strategic decision-making.
 
-## Run Locally
+## Overview
 
-**Prerequisites:**  Node.js
+Making strategic decisions often involves uncertainty, multiple possible outcomes, and complex trade-offs.
 
+AETHERION explores the use of AI to help users examine scenarios, consider different possibilities, and understand potential consequences before making decisions.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Project Goals
+
+- Explore AI-assisted strategic decision-making.
+- Simulate different scenarios and possible outcomes.
+- Support structured analysis of complex situations.
+- Make AI-powered scenario exploration more accessible.
+
+## Key Features
+
+*Document the actual implemented features here. Add only features that are currently working in the application.*
+
+## Technology Stack
+
+The project uses the technologies and tools configured in its source code.
+
+- AI integration: Google Gemini (if used in the current implementation)
+- Development environment: Google AI Studio
+- Runtime: Node.js
+- Package management: npm
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- A valid Gemini API key (if required by the application)
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/revanth2444-cmyk/AETHERION-.git
+   ```
+
+2. Open the project directory:
+
+   ```bash
+   cd AETHERION-
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure your environment variables in `.env.local`:
+
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Live Demo
+
+Explore the application in Google AI Studio:
+
+[Open AETHERION](https://aistudio.google.com/apps/c4785d5e-2ad5-48a9-8a64-5dfc774cc280?showPreview=true&showAssistant=true).
+## Future Improvements
+
+Potential areas for further development include:
+
+- More advanced scenario modelling.
+- Improved evaluation of alternative decisions.
+- Better visualisation of simulation results.
+- Expanded scenario testing capabilities.
+
+## Project Information
+
+**Project:** AETHERION  
+**Category:** Artificial Intelligence / Strategic Simulation  
+**Developer:** Revanth Kumar Varakala
+
+---
+
+*Exploring possibilities. Evaluating decisions. Understanding outcomes.*
