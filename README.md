@@ -21,7 +21,19 @@ AETHERION explores the use of AI to help users examine scenarios, consider diffe
 
 ## Key Features
 
-*Document the actual implemented features here. Add only features that are currently working in the application.*
+AETHERION features a unified strategic intelligence interface with the following modules:
+
+- **Executive Terminal:** Central interface for interacting with the AETHERION system.
+- **Digital Twin:** Dedicated workspace for digital-twin-related capabilities.
+- **Deep Intelligence:** Interface for AI-powered intelligence and analysis.
+- **Execution Protocol:** Dedicated module for execution-related workflows.
+- **Strategic Simulation:** Workspace for exploring strategic scenarios and simulations.
+- **Security Protocol:** Dedicated security management interface.
+- **Decision Archive:** Interface for accessing and reviewing decisions.
+- **Neural Memory:** Dedicated memory management module.
+- **System Manifest:** Central location for system information and configuration.
+- **AI CEO Interface:** Conversational interface with text and voice interaction controls.
+- **Simulation Controls:** Run Simulation action and current strategy status display.
 
 ## Technology Stack
 
